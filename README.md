@@ -1,5 +1,11 @@
 # Exam app
 
-This page holds the files the Exam app uses to install and update itself.
+## [⬇ Download the student app (Windows)](https://github.com/ExpertyMind/exam-app-releases/releases/download/student-test-1/exam-student-setup.exe)
 
-Students: open **Releases** (on the right) and download the student setup of the newest release, if there is one.
+Open the file after it downloads. If Windows shows a blue warning, press **More info**, then **Run anyway**.
+
+This is a test version.
+
+---
+
+For teachers: [⬇ Phone app (Android)](https://github.com/ExpertyMind/exam-app-releases/releases/download/phone-test-1/exam-sir-phone.apk)
