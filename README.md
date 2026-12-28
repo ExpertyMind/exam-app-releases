@@ -2,13 +2,13 @@
 
 ## Students
 
-### [⬇ Download the student app (Windows)](https://github.com/ExpertyMind/exam-app-releases/releases/download/student-test-1/exam-student-setup.exe)
+### [⬇ Download the student app (Windows)](https://github.com/ExpertyMind/exam-app-releases/releases/latest/download/exam-student-setup.exe)
 
 ## Teachers
 
-### [⬇ Download the teacher app (Windows)](https://github.com/ExpertyMind/exam-app-releases/releases/download/teacher-test-1/exam-sir-setup.exe)
+### [⬇ Download the teacher app (Windows)](https://github.com/ExpertyMind/exam-app-releases/releases/latest/download/exam-sir-setup.exe)
 
-### [⬇ Download the teacher phone app (Android)](https://github.com/ExpertyMind/exam-app-releases/releases/download/phone-test-1/exam-sir-phone.apk)
+### [⬇ Download the teacher phone app (Android)](https://github.com/ExpertyMind/exam-app-releases/releases/latest/download/exam-sir-phone.apk)
 
 ---
 
